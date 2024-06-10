@@ -13,6 +13,19 @@
 
 ![loads](./figs/loads_powers.png)
 
+Cases loads are defined as a dictionary that is modified for a given time of the day as follows:
+
+```
+params = {}  # empty dictionary or dictionary with other parameters
+
+excel_file = './cigre_lv.xlsx'  # path to the provided excel file with the loads definitions
+load = tools.loads() 
+load.case = 'Case 1'  # select the case ('Case 0', 'Case 1' or 'Case 2')
+load.read(excel_file)
+
+time_HH = 20 # this means 20:00 hs
+load.set_loads(time_HH,params)   # params dictionary is updated with the new loads
+```
 
 ## AC/DC Converters
 
