@@ -2,8 +2,8 @@
 #include <stdlib.h>
 #include "daesolver_run.h"
 
-#include "c:\Users\jmmau\anaconda3\Library\include/mkl_pardiso.h"
-#include "c:\Users\jmmau\anaconda3\Library\include/mkl.h"
+#include "c:\Users\asus\anaconda3\Library\include/mkl_pardiso.h"
+#include "c:\Users\asus\anaconda3\Library\include/mkl.h"
 
 // cl example.c /I "C:\Users\jmmau\anaconda3\Library\include\" /link /libpath:"C:\Users\jmmau\anaconda3\pkgs\mkl-devel-2021.4.0-hb8b2395_640\Library\lib\" "C:\Users\jmmau\anaconda3\pkgs\mkl-devel-2021.4.0-hb8b2395_640\Library\lib\mkl_intel_lp64_dll.lib" "C:\Users\jmmau\anaconda3\pkgs\mkl-devel-2021.4.0-hb8b2395_640\Library\lib\mkl_sequential_dll.lib"
 
