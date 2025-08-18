@@ -246,14 +246,11 @@ def set_loads(excel_file,params,case,xy_0=False):
             p_kw   = df_loads_ac.loc[item]['P (kW)']
             q_kvar = df_loads_ac.loc[item]['Q (kvar)']
     
-            for ph in ['a']:
+            for ph in ['a','b','c']:
                 params.update({f'p_load_{item}_{ph}':load_factor*1e3*p_kw})
                 params.update({f'q_load_{item}_{ph}':load_factor*1e3*q_kvar})        
     
-            for ph in ['b','c']:
-                params.update({f'p_load_{item}_{ph}':0.0})
-                params.update({f'q_load_{item}_{ph}':0.0})    
-            
+           
     for item in df_loads_dc.index:
         p_kw   = df_loads_dc.loc[item]['Pdc (kW)']
 
