@@ -3,7 +3,7 @@
 This module replaces the compiled model of the original notebooks
 (cigre_eu_lv_acdc.py + solver_ini/solver_run, generated with pydae 0.53.5 and the
 former pydae.urisi builder, Windows only) by a portable model built at run time
-from the same network file, ../cigre_eu_lv_acdc.hjson.
+from the same network file, ../model/cigre_eu_lv_acdc.hjson.
 
 The network is algebraic (the only dynamic state is the frequency integrator of
 the MV source), so each operating point is the steady state of the DAE system,
@@ -31,7 +31,7 @@ import numpy as np
 import scipy.sparse.linalg as spla
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-HJSON = os.path.join(HERE, '..', 'cigre_eu_lv_acdc.hjson')
+HJSON = os.path.join(HERE, '..', 'model', 'cigre_eu_lv_acdc.hjson')
 
 V_BASE = 400.0 / np.sqrt(3)
 # droop-controlled converters (AC bus, rating S_max in VA) of the article (Table 2)

@@ -8,7 +8,7 @@
     (mean and range over seeds where the method is random; hollow marker = at least
     one run exceeds a voltage or feeder-current limit during the day).
 
-Output: results/diagnostics.png
+Output: ../results/reproduction/diagnostics.png
 """
 import json
 import os

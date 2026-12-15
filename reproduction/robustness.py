@@ -24,7 +24,7 @@ returned setpoints (the article-aligned OFO returns its last iterate). Feasibili
 the quantities measured by each controller (historical: phase-a currents; article:
 largest phase current).
 
-Output: results/robustness[_article].json and results/robustness[_article]_summary.csv
+Output: ../results/reproduction/robustness[_article].json and robustness[_article]_summary.csv
 """
 import argparse
 import json

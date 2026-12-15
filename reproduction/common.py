@@ -8,11 +8,13 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
-sys.path.insert(0, ROOT)
+MODEL_DIR = os.path.join(ROOT, 'model')
+sys.path.insert(0, MODEL_DIR)
 import cigre_eu_lv_acdc_tools as tools  # noqa: E402  (load profiles of the repository)
 
-EXCEL = os.path.join(ROOT, 'cigre_lv.xlsx')
-RESULTS = os.path.join(HERE, 'results')
+EXCEL = os.path.join(ROOT, 'data', 'cigre_lv.xlsx')
+ORIGINAL = {k: os.path.join(ROOT, 'results', k) for k in ('ofo', 'pso', 'base_case')}  # saved by the notebooks
+RESULTS = os.path.join(ROOT, 'results', 'reproduction')
 
 # droop-controlled VSCs (article, Table 2): rating S_max (VA) and default active-power reference (pu)
 VSCS = [

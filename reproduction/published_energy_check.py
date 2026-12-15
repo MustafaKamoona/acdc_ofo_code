@@ -61,10 +61,11 @@ for method, case, pattern in RUNS:
     Pd, Qd = day['p'], day['q']                       # Base Case, hours 0-23
     k_hour = [0] + [(k - 1) % 24 for k in range(1, 32)]
     pb, qb = Pd[k_hour], Qd[k_hour]                   # notebook sampling, 32 samples
-    q_saved = np.load(os.path.join(C.ROOT, f'q_base_W_Case{case}.npy')).ravel()
+    q_saved = np.load(os.path.join(C.ORIGINAL['base_case'], f'q_base_W_Case{case}.npy')).ravel()
     base_check = float(np.max(np.abs(qb - q_saved)))
 
-    T, P, Q = [np.load(os.path.join(C.ROOT, pattern.format(k))).ravel() for k in ('time', 'p_MV0', 'q_MV0')]
+    folder = C.ORIGINAL['ofo' if method == 'OFO' else 'pso']
+    T, P, Q = [np.load(os.path.join(folder, pattern.format(k))).ravel() for k in ('time', 'p_MV0', 'q_MV0')]
 
     # 1. article procedure, 0-31 h
     th = T / 3600 * 24 / 25 - 4.5

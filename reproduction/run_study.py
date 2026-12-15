@@ -29,7 +29,7 @@ The article-aligned OFO is deterministic (one run).
 Every run is evaluated with evaluation.py: hourly steady states 0-23, energies with
 one-hour steps, compliance at all LV buses and phases and at the feeder heads.
 
-Output: results/<method>[_<particles>x<iterations>]_<policy>_case<k>.json and _summary.csv
+Output: ../results/reproduction/<method>[_<particles>x<iterations>]_<policy>_case<k>.json and _summary.csv
 """
 import argparse
 import json
@@ -53,7 +53,7 @@ STORED = {'historical': {0: 'optimized_params_Case0.json', 1: 'optimized_params_
 
 def stored_setpoints(fname):
     """Setpoint vector u (pu) from a parameter file saved by the notebooks."""
-    p = json.load(open(os.path.join(C.ROOT, fname)))
+    p = json.load(open(os.path.join(C.ORIGINAL['pso' if 'PSO' in fname else 'ofo'], fname)))
     return np.array([v for vsc in C.VSCS for v in
                      (sum(p[f'p_vsc_{ph}_ref_{vsc["name"]}'] for ph in 'abc') / vsc['S_max'],
                       sum(p[f'q_vsc_{ph}_{vsc["name"]}'] for ph in 'abc') / vsc['S_max'])])
