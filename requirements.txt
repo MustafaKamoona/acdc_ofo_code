@@ -1,0 +1,12 @@
+# Environment of the reproduction scripts (reproduction/), verified with Python 3.10.9 on Windows 10.
+# pydae 1.9.0 gives identical results (checked); pydae-uds must be >= 1.3.0.
+pydae==1.10.0
+pydae-uds==1.3.0
+casadi==3.8.2
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+openpyxl==3.1.5
+hjson==3.1.0
+# Optional, only for plot_diagnostics.py:
+# matplotlib==3.10.9

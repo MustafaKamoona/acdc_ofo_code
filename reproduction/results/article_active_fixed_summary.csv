@@ -1,0 +1,7 @@
+case,run,seed,saving_kWh,saving_pct,reactive_net_reduction_pct,reactive_abs_integral_reduction_pct,v_min_pu,v_max_pu,max_loading_R01_pct,max_loading_I01_pct,max_loading_C01_pct,hours_voltage_violation,hours_current_violation,feasible_all_day,runtime_s
+0,base,,0.000,0.0000,0.000,0.000,0.99423,1.04684,84.10,105.56,89.84,0,5,False,
+0,run,,96.764,1.0742,2.558,2.558,0.99133,1.04388,79.31,73.37,80.67,0,0,True,1.0
+1,base,,0.000,0.0000,0.000,0.000,0.97661,1.04390,107.68,81.17,112.09,0,5,False,
+1,run,,4.018,0.0328,1.215,1.215,0.96483,1.03679,81.59,91.74,120.19,0,11,False,1.0
+2,base,,0.000,0.0000,0.000,0.000,0.99347,1.04524,100.84,77.52,109.74,0,4,False,
+2,run,,-1.576,-0.0129,1.619,1.619,0.97942,1.03879,108.64,86.80,67.12,0,2,False,1.1
